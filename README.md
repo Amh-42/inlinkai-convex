@@ -1,57 +1,58 @@
-<h1 align="center">
-  Convex SaaS
-</h1>
-
 <div align="center">
-  <p>
-  A production-ready Convex Stack for your next SaaS application with Stripe integration, TanStack, Resend, Tailwindcss, and shadcn.
-  </p>
+
+<img src=".github/banner.svg" alt="inlinkai-convex: An unmodified copy of the Convex SaaS starter template" width="100%">
+
+<h3>A saved copy of the open source Convex SaaS starter: Convex, Vite, Stripe and Resend.</h3>
+
+<p>
+<a href="#run-it">Run it</a> ·
+<a href="#credits">Credits</a>
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Licence-MIT-16a34a?style=flat-square" alt="Licence: MIT">
+<img src="https://img.shields.io/badge/Backend-Convex-ee342f?style=flat-square" alt="Backend: Convex">
+<img src="https://img.shields.io/badge/Frontend-React%2018-149eca?style=flat-square" alt="Frontend: React 18">
+</p>
+
 </div>
 
-<div align="center">
-    <a href="https://convex-saas.netlify.app">Live Demo</a> |  <a href="https://github.com/get-convex/convex-saas/tree/main/docs">Documentation</a>
-  <div align="center"><br>
-  <a href="https://labs.convex.dev/convex-saas"> <img src="https://github.com/get-convex/convex-saas/blob/v1markchanges/public/images/convexsaas.png" alt="convex saas" /></a>
-</div>
-   
-  </p>
-</div>
+---
 
-# Features
+This repository holds the **Convex SaaS** template as a starting point. Despite its name, it contains no InlinkAI specific code: titles, plans and copy are still the template's own.
 
-Features provided out of the box:
+## Included by the template
 
-- 🧩 **Convex**: A complete, reactive, typesafe backend with authentication and file storage.
-- ⚡ **Vite**: Next-Gen Frontend Tooling.
-- 🛍️ **Stripe**: Subscription Plans, Customer Portal, and more.
-- 🔑 **Authentication**: Email Code and Social Logins.
-- 🎨 **TailwindCSS**: Utility-First CSS Framework.
-- 📐 **ShadCN**: Composable React components.
-- 🌙 **Easy Theming**: Switch between Light and Dark modes with ease.
-- 🗺️ **TanStack Router**: Simple Route Definitions.
-- 📧 **Resend**: Email for Developers.
-- 💌 **React Email**: Customizable Emails with React.
-- 📋 **Conform**: Type-Safe Form Validation based on Web Fundamentals.
-- 📥 **File Uploads**: Profile Picture Uploads with Convex.
-- 🌐 **I18N**: Internationalization for your App.
-- 🧰 **TanStack Development Tools**: Enhanced Development Experience.
-- 💅 **Modern UI**: Carefully crafted UI with a Modern Design System.
-- 🏕 **Custom Pages**: Landing, Onboarding, Dashboard and Admin Pages.
-- 📱 **Responsive**: Works on all devices, from Mobile to Desktop.
--
+Email code and social sign in, Stripe subscriptions with a webhook, file uploads, email with React Email, light and dark themes, English and Spanish translations, and TanStack Router pages for login, onboarding, dashboard and billing.
 
-## [Live Demo](https://convex-saas.netlify.app)
+## Run it
 
-> [!NOTE]
-> Convex SaaS is an Open Source Template that is a direct port of the amazing
-> work of [Daniel Kanem](https://twitter.com/DanielKanem) in [Remix SaaS](https://github.com/dev-xo/remix-saas).
-> As that template does, this one shares common bits of code with: [Indie
-> Stack](https://github.com/remix-run/indie-stack), [Epic
-> Stack](https://github.com/epicweb-dev/epic-stack), [Supa Stripe
-> Stack](https://github.com/rphlmr/supa-stripe-stack), and some other amazing
-> Open Source resources. Check them out, please!
+```bash
+npm install
+npm run dev        # Vite and convex dev together
+npm run build
+npm run typecheck
+```
 
-## Getting Started
+Backend variables, set on the Convex deployment: `AUTH_RESEND_KEY`, `AUTH_EMAIL`, `HOST_URL`, `SITE_URL`, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`.
 
-Check out the [Getting Started Documentation](https://github.com/get-convex/convex-saas/tree/main/docs) to get up
-and running.
+## Repository
+
+```text
+convex/    schema, auth, Stripe, HTTP webhook, email
+src/       routes and UI components
+public/    images and translation files
+docs/      template documentation
+```
+
+The original template README is kept in [README_orig.md](README_orig.md).
+
+## Credits
+
+The template is [get-convex/convex-saas](https://github.com/get-convex/convex-saas), a port of [Remix SaaS](https://github.com/dev-xo/remix-saas) by [Daniel Kanem](https://twitter.com/DanielKanem).
+
+## License
+
+MIT, copyright Remix SaaS. See [LICENSE](LICENSE).
+
+<div align="center"><br><sub>Template · Saved · Unchanged</sub></div>
